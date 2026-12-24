@@ -27,3 +27,7 @@ The demo accounts are initialized inside `ATMSystem.java` in the `ATMGUI` constr
 ## Try it
 
 Deposit 100, withdraw 40 and check that the displayed balance rises by 60. Log out, log in again and compare the balance. Restart the program to reset all account data. The example uses floating-point amounts and is unsuitable for real transactions.
+
+---
+
+If you find this project useful, please consider giving it a ⭐ star!
